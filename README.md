@@ -2,6 +2,8 @@
 
 # RAMAYANA
 
+Inspired by Gireesh Kumar Reddy.
+
 ### The Journey of Rama
 
 Cinematic and cultural storytelling, adapted by Zyberlane.
@@ -54,6 +56,5 @@ This repository is a public showcase of the project, presenting its digital expe
 
 ## Rights & Attribution
 
-- Adapted from the original work by Gireesh Kumar Reddy, credited. Reuse permission was given by the original author and does not replace any third-party rights.
 - This is an independent concept project. Names and imagery belong to their respective owners, and no affiliation or endorsement is implied.
 - Presentation and management: Zyberlane.
